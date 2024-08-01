@@ -1,2 +1,17 @@
-[ExampleMod](https://github.com/tModLoader/tModLoader/tree/1.4.4/ExampleMod)<br>
+## 原始碼
+[1.4.0.5](https://github.com/chienniman/Terraria-Source-Code)
+
+## 文件
 [Tmodloader docs](https://docs.tmodloader.net/docs/stable/annotated.html)
+
+[Terraria_Wiki](https://terraria.fandom.com/wiki/Terraria_Wiki)
+
+## 參考資源
+
+[ExampleMod](https://github.com/tModLoader/tModLoader/tree/1.4.4/ExampleMod)
+
+[RiptideMod](https://github.com/chienniman/RiptideMod/tree/main)
+
+[CalamityOverhaul](https://github.com/hocha113/CalamityOverhaul)
+
+[FoolsLynx/TutorialMod](https://github.com/FoolsLynx/TutorialMod)
