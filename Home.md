@@ -15,6 +15,8 @@
 
 [RiptideMod](https://github.com/chienniman/RiptideMod/tree/main)
 
+[CalamityMod](https://github.com/MountainDrew8/CalamityMod)
+
 [CalamityOverhaul](https://github.com/hocha113/CalamityOverhaul)
 
 [FoolsLynx/TutorialMod](https://github.com/FoolsLynx/TutorialMod)
