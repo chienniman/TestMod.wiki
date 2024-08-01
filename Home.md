@@ -9,7 +9,7 @@
 ## 繪圖
 [piskelapp](https://www.piskelapp.com/)
 
-## 參考資源
+## 參考模組
 
 [ExampleMod](https://github.com/tModLoader/tModLoader/tree/1.4.4/ExampleMod)
 
