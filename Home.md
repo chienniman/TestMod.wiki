@@ -13,10 +13,12 @@
 
 [ExampleMod](https://github.com/tModLoader/tModLoader/tree/1.4.4/ExampleMod)
 
-[RiptideMod](https://github.com/chienniman/RiptideMod/tree/main)
-
 [CalamityMod](https://github.com/MountainDrew8/CalamityMod)
+
+[CheatCommands](https://github.com/abluescarab/tModLoader-CheatCommands)
 
 [CalamityOverhaul](https://github.com/hocha113/CalamityOverhaul)
 
 [FoolsLynx/TutorialMod](https://github.com/FoolsLynx/TutorialMod)
+
+[RiptideMod](https://github.com/chienniman/RiptideMod/tree/main)
