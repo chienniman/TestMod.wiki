@@ -26,3 +26,5 @@
 [FoolsLynx/TutorialMod](https://github.com/FoolsLynx/TutorialMod)
 
 [RiptideMod](https://github.com/chienniman/RiptideMod/tree/main)
+
+[SleepCapsule](https://github.com/Varollo/SleepCapsule/tree/main)
