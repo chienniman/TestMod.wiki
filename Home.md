@@ -4,6 +4,8 @@
 ## 文件
 [Tmodloader docs](https://docs.tmodloader.net/docs/stable/annotated.html)
 
+[Terraria_Calamity_Mod](https://terraria-calamity-mod.fandom.com/zh/wiki/Terraria_Calamity_Mod_%E4%B8%AD%E6%96%87_Wiki)
+
 [Terraria_Wiki](https://terraria.fandom.com/wiki/Terraria_Wiki)
 
 ## 繪圖
