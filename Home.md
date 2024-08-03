@@ -15,6 +15,8 @@
 
 [ExampleMod](https://github.com/tModLoader/tModLoader/tree/1.4.4/ExampleMod)
 
+[HEROsMod](https://github.com/JavidPack/HEROsMod)
+
 [CalamityMod](https://github.com/MountainDrew8/CalamityMod)
 
 [CheatCommands](https://github.com/abluescarab/tModLoader-CheatCommands)
